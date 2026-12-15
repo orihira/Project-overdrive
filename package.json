@@ -1,0 +1,1 @@
+{"name": "project-overdrive", "version": "2026.12.14-11", "private": true, "scripts": {"test": "node tests/sim.test.js && node tests/smoke.test.js && node tests/vfx.test.js && node tests/models.test.js && node tests/env.test.js"}}
